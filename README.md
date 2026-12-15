@@ -1,2 +1,3 @@
-# Misc-Programming-Portfolio
+# Misc Programming Portfolio
+
 This repo contains all my materials for self-teaching myself programming languages,
